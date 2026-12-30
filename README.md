@@ -1,6 +1,18 @@
 # Singapore Job Market Intelligence
 
-How did vacancy rates change across six selected Singapore industries between Q2 2025 and Q2 2026?
+## Which industries had the most vacancies?
+
+![Vacancy counts and rates in six sectors](reports/volume.png)
+
+Professional services had about 6,200 vacancies in Q2 2026, up 400 year on year. IT and other information services had the highest vacancy rate among these sectors, yet ranked fourth by volume with about 4,000 vacancies. The number of positions depends on the size of the industry as well as its vacancy rate.
+
+[Compare both quarters](reports/volume.csv) | [Run the analysis](volume.py)
+
+**Counting method.** For each industry and quarter, add professionals, managers and executives (PME) and non-PME vacancies. The three other occupational categories divide the same workforce differently. Adding all five rows would double count vacancies. Published component counts are rounded, so totals and changes are approximate. These are vacancies at quarter end, not hires during the quarter.
+
+Contains information from [Number of Job Vacancy by Industry and Occupation - Quarterly](https://data.gov.sg/datasets/d_d3f02543c4d0dd197c56637eefc32624/view), Ministry of Manpower, Singapore, Labour Market Survey, via data.gov.sg, under the Singapore Open Data Licence linked below. [Source snapshot](data/counts.csv).
+
+## How did vacancy rates change?
 
 ![Vacancy rates and year-on-year changes for six industries](reports/vacancies.png)
 
@@ -22,6 +34,7 @@ Tested with Python 3.14 on Windows. From the repository root in PowerShell, run 
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe analyze.py
+.\.venv\Scripts\python.exe volume.py
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ~~~
 
