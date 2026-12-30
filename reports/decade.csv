@@ -1,0 +1,7 @@
+industry,start_total,end_total,total_growth_pct,start_pme,end_pme,share_change_pp,rate_change_pp,rate_sd_pp,peak_total,first_peak
+it and other information services,1900,4000,110.526,1200,2000,-13.158,0.3,2.066,9800,2022-Q2
+financial services,2700,4500,66.667,1500,2500,0.0,0.7,1.148,12500,2021-Q4
+insurance services,400,600,50.0,200,400,16.667,0.2,0.603,1000,2024-Q2
+professional services,3900,6200,58.974,1700,2900,3.184,0.1,1.129,10200,2022-Q2
+health and social services,2700,4400,62.963,900,1600,3.03,0.2,1.109,8100,2022-Q2
+retail trade,3300,1900,-42.424,100,200,7.496,-1.9,1.347,5700,2022-Q2

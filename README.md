@@ -1,5 +1,22 @@
 # Singapore Job Market Intelligence
 
+## A decade of vacancies, Q2 2016 to Q2 2026
+
+![Quarterly total vacancies, PME vacancies and PME share by industry](reports/trends.png)
+
+**More PME vacancies can coincide with a smaller PME share.** In IT and other information services, PME vacancies rose from about 1,200 to 2,000. Total vacancies grew faster, from 1,900 to 4,000. The PME share therefore fell from 63.2% to 50.0%.
+
+**The starting date matters.** IT vacancies more than doubled over the decade, yet fell about 59% from the Q2 2022 peak of 9,800. Four of the six industries first reached their highest observed vacancy count in Q2 2022. These survey snapshots cannot establish the causes of the decline.
+
+**Reading the chart.** Compare sectors down each column using the same scale. Thin lines show observations. Thick lines average the current and previous three quarters within each industry. Each year tick marks Q2. PME means professionals, managers and executives.
+
+[Quarterly data](reports/quarterly.csv) | [Ten-year summary](reports/decade.csv) | [Python analysis](trends.py)
+
+- Each industry has 41 observations. Counts measure vacancies at quarter end. Adding quarters would count some openings more than once.
+- PME share divides PME vacancies by all vacancies in that industry. The vacancy rate uses total manpower demand as its denominator.
+- Growth compares the two endpoints. Year-on-year changes compare each quarter with four quarters earlier. Rate and share changes use percentage points. Blank cells indicate insufficient history or a zero growth denominator.
+- The population standard deviation of the 41 vacancy rates ranged from 0.60 percentage points in insurance to 2.07 in IT. It describes historical variation, including trends. Small rounded counts make shares particularly sensitive to rounding.
+
 ## Which industries had the most vacancies?
 
 ![Vacancy counts and rates in six sectors](reports/volume.png)
@@ -35,6 +52,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe analyze.py
 .\.venv\Scripts\python.exe volume.py
+.\.venv\Scripts\python.exe trends.py
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ~~~
 
